@@ -14,4 +14,4 @@ ShellCheck, Bash syntax checks and the Docker lifecycle test passed on Ubuntu. R
 
 Student review of the pull requests and public image publication are pending.
 
-Issues #6 through #9 are in the Week 2 milestone and in the project board’s In Progress column. [Week 2 milestone](https://github.com/muhammedalisakci-04/student-information-system/milestone/2) · [Project board](https://github.com/users/muhammedalisakci-04/projects/1/views/1)
+The Week 2 milestone and project board track issues #6 through #9. [Week 2 milestone](https://github.com/muhammedalisakci-04/student-information-system/milestone/2) · [Project board](https://github.com/users/muhammedalisakci-04/projects/1/views/1)
