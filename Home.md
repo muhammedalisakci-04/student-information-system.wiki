@@ -10,10 +10,11 @@ Start with the [v1.0 release](https://github.com/muhammedalisakci-04/student-inf
 
 ## Lab references
 
+- [Release verification, Docker image digest and checks](https://github.com/muhammedalisakci-04/student-information-system/wiki/Release-verification)
 - [Data model and transactions](https://github.com/muhammedalisakci-04/student-information-system/wiki/Data-model-and-transactions)
 - [Running the lab demo](https://github.com/muhammedalisakci-04/student-information-system/wiki/Running-the-lab-demo)
 - [Slides, live commands and Q&A](https://github.com/muhammedalisakci-04/student-information-system/tree/v1.0/docs/presentation)
-- [Project milestones](https://github.com/muhammedalisakci-04/student-information-system/milestones) · [All project issues](https://github.com/muhammedalisakci-04/student-information-system/issues?q=is%3Aissue)
+- [Completed milestones](https://github.com/muhammedalisakci-04/student-information-system/milestones?state=closed) · [All project issues](https://github.com/muhammedalisakci-04/student-information-system/issues?q=is%3Aissue)
 
 ---
 
