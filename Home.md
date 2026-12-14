@@ -1,3 +1,22 @@
+## Student Information System
+
+Start with the [v1.0 release](https://github.com/muhammedalisakci-04/student-information-system/releases/tag/v1.0), [installation guide](https://github.com/muhammedalisakci-04/student-information-system/blob/v1.0/INSTALL.md) and [CLI manual](https://github.com/muhammedalisakci-04/student-information-system/blob/v1.0/MANUAL.md).
+
+| Week | Record |
+| --- | --- |
+| 1 | [Repository, environment and planning](#week-1-progress) |
+| 2 | [Docker network, PostgreSQL and persistence](https://github.com/muhammedalisakci-04/student-information-system/wiki/Week-2-progress) |
+| 3 | [Student commands, tests and final release](https://github.com/muhammedalisakci-04/student-information-system/wiki/Week-3-progress) |
+
+## Lab references
+
+- [Data model and transactions](https://github.com/muhammedalisakci-04/student-information-system/wiki/Data-model-and-transactions)
+- [Running the lab demo](https://github.com/muhammedalisakci-04/student-information-system/wiki/Running-the-lab-demo)
+- [Slides, live commands and Q&A](https://github.com/muhammedalisakci-04/student-information-system/tree/v1.0/docs/presentation)
+- [Project milestones](https://github.com/muhammedalisakci-04/student-information-system/milestones) · [All project issues](https://github.com/muhammedalisakci-04/student-information-system/issues?q=is%3Aissue)
+
+---
+
 # Week 1 progress
 
 **Reporting week** 25 November–1 December 2026  
