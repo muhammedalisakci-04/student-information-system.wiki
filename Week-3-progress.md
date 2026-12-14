@@ -11,6 +11,8 @@
 
 ## Release status
 
-The Week 3 integration pull request is open and running CI. The final version tag and public image verification are tracked in the final milestone.
+The changes reached `develop` in #20 and `main` in [release PR #21](https://github.com/muhammedalisakci-04/student-information-system/pull/21). The [v1.0 tag checks](https://github.com/muhammedalisakci-04/student-information-system/actions/runs/49319510654) passed on 14 December 2026. Both public Docker Hub tags returned the same image digest. [Release verification](https://github.com/muhammedalisakci-04/student-information-system/wiki/Release-verification)
+
+All 12 issue cards and six original planning cards are in Done. [Issue history](https://github.com/muhammedalisakci-04/student-information-system/issues?q=is%3Aissue%20is%3Aclosed) records the implementation and verification. The [presentation materials](https://github.com/muhammedalisakci-04/student-information-system/tree/v1.0/docs/presentation) include the slides, rehearsal and Q&A. The course deadline is 18 December and the live presentation period is 22–29 December 2026.
 
 [Week 3 pull request](https://github.com/muhammedalisakci-04/student-information-system/pull/20) · [Final milestone](https://github.com/muhammedalisakci-04/student-information-system/milestone/3)
